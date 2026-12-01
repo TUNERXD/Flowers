@@ -726,7 +726,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PomodoroTimer
   timerText: {fileID: 1326562011}
   button: {fileID: 1150617554}
-  startTime: 25
+  pomodoroTime: 0.1
+  breakTime: 0.05
 --- !u!4 &742867633
 Transform:
   m_ObjectHideFlags: 0
